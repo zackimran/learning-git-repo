@@ -5,4 +5,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Hello step
-        run: echo "Hello, Welcome to GHA"
+        run: |
+          echo "This is a line one"
+          echo "This is a line two"
+          echo "This is a line three"
