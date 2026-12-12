@@ -1,0 +1,8 @@
+name: Helo print
+on: workflow_dispatch
+jobs:
+  Hello:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Hello step
+        run: echo "Hello, Welcome to GHA"
