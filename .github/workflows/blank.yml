@@ -1,11 +1,29 @@
-name: Helo print
+name: multiple workflows
 on: workflow_dispatch
 jobs:
-  Hello:
+  code:
     runs-on: ubuntu-22.04
     steps:
-      - name: Hello step
-        run: |
-          echo "This is a line one"
-          echo "This is a line two"
-          echo "This is a line three"
+      - name: code checkout
+        run: echo "Code checkout from github"
+
+  Build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Build the code
+        run: echo "Building the code"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test the code
+        run: echo "Testing the code"
+
+
+  deploy:
+    runs-on: ubuntu-slim
+    steps:
+      - name: deploy the code
+        run: echo "Deploying the code"
+    
+  
